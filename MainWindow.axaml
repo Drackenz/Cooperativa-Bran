@@ -1,0 +1,100 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Cooperativa_Bran.MainWindow"
+        Width="850"
+        Height="700"
+        Title="Solicitud de Crédito">
+
+	<ScrollViewer>
+
+		<StackPanel Margin="20"
+                    Spacing="8">
+
+			<TextBlock Text="Solicitud de Crédito"
+                       FontSize="22"/>
+
+			<TextBlock Text="Código de Socio"/>
+			<TextBox x:Name="txtCodigo"/>
+
+			<TextBlock Text="Nombre del Socio"/>
+			<TextBox x:Name="txtNombre"
+                     IsReadOnly="True"/>
+
+			<TextBlock Text="Monto Solicitado"/>
+
+			<Slider x:Name="slMonto"
+                    Minimum="200"
+                    Maximum="5000"
+                    Value="1000"/>
+
+			<TextBox x:Name="txtMonto"
+                     Text="1000"/>
+
+			<TextBlock Text="Plazo"/>
+
+			<ComboBox x:Name="cbPlazo">
+
+				<ComboBoxItem Content="6"/>
+				<ComboBoxItem Content="12"/>
+				<ComboBoxItem Content="24"/>
+				<ComboBoxItem Content="36"/>
+				<ComboBoxItem Content="48"/>
+
+			</ComboBox>
+
+			<TextBlock Text="Tasa"/>
+
+			<TextBox Text="12.00%"
+                     IsReadOnly="True"/>
+
+			<Border BorderThickness="1"
+                    Padding="10">
+
+				<StackPanel>
+
+					<TextBlock x:Name="txtCuota"/>
+
+					<TextBlock x:Name="txtTotal"/>
+
+					<TextBlock x:Name="txtIntereses"/>
+
+				</StackPanel>
+
+			</Border>
+
+			<TextBlock Text="Destino"/>
+
+			<CheckBox x:Name="chkInsumos"
+                      Content="Insumos"/>
+
+			<CheckBox x:Name="chkGanado"
+                      Content="Ganado"/>
+
+			<CheckBox x:Name="chkEquipo"
+                      Content="Equipo"/>
+
+			<CheckBox x:Name="chkOtro"
+                      Content="Otro"/>
+
+			<TextBox x:Name="txtOtro"
+                     Watermark="Especifique"
+                     IsVisible="False"/>
+
+			<TextBlock Text="Justificación"/>
+
+			<TextBox x:Name="txtJustificacion"
+                     Height="100"
+                     AcceptsReturn="True"/>
+
+			<ToggleSwitch x:Name="swReglamento"
+                          Content="Acepto reglamento"/>
+
+			<Button x:Name="btnEnviar"
+                    Content="Enviar Solicitud"
+                    Width="180"/>
+
+		</StackPanel>
+
+	</ScrollViewer>
+
+</Window>
